@@ -9,7 +9,7 @@
 - Prensa/Media
 - [Conferencias](Conferencias)
 - Galería
-- [Contacto](Conferencias)
+- [Contacto](Contacto)
 
 ## Sub - Secciones
 
