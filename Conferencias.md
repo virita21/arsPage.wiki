@@ -1,0 +1,6 @@
+- Nombre: **name**: "String"
+- Fecha: **date**: "Date Time"
+- Hora de inicio: **start_time**: "DateTime"
+- Hora de final: **time_end**: *DateTime*
+- Lugar: **place**: "Place"
+- Invitados: **guests**: *[User]*
