@@ -7,7 +7,7 @@
 - Triple Corona
 - Travesías
 - Prensa/Media
-- [Conferencias] (Conferencias)
+- [Conferencias](Conferencias)
 - Galería
 - Contacto
 
